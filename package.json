@@ -1,0 +1,17 @@
+{
+  "name": "fairshare-cop5818",
+  "version": "1.0.0",
+  "description": "FairShare: roommate expense tracker (COP 5818 final project)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/seed.js",
+    "reset-db": "node scripts/seed.js --clean",
+    "test": "node --test test/money.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "better-sqlite3": "^12.2.0",
+    "express": "^4.21.2"
+  }
+}
